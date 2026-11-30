@@ -1,0 +1,19 @@
+# Результаты сборки
+**/bin/
+**/obj/
+artifacts/
+
+# Локальные настройки IDE
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.DotSettings.user
+
+# Резервные и временные файлы
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
